@@ -1,5 +1,9 @@
+import HeroComponent from "./sections/HeroComponent";
+
 const LandingPage = () => {
-  return <div>LandingPage</div>;
+  return <div>
+    <HeroComponent/>
+  </div>;
 };
 
 export default LandingPage;
